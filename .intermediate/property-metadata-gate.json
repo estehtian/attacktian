@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "input": "c306a2208c96c35057814ce14f2f9d200152b66ee5ea00e2c4563cfdb620872e",
+  "output": "83b6f6534386e21086199261d925202897789504fac15ee7b129d98bbea5c451",
+  "decoratedOnly": false,
+  "roots": [
+    "packs",
+    "scripts",
+    "src",
+    "test"
+  ],
+  "files": [
+    "vite.config.ts"
+  ]
+}
