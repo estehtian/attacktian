@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "name": "enemy-phase-out",
+  "particles": [
+    {
+      "nbParticles": 400,
+      "gravity": [
+        0,
+        0.6,
+        0
+      ],
+      "renderMode": "billboard",
+      "intensity": 4,
+      "appearance": "circular",
+      "easeFunction": "easeOutQuad",
+      "fadeAlpha": [
+        0.1,
+        0.6
+      ],
+      "fadeSize": [
+        0.1,
+        0.8
+      ],
+      "blendingMode": "additive"
+    }
+  ],
+  "emitters": [
+    {
+      "particlesIndex": 0,
+      "loop": false,
+      "duration": 1.3,
+      "nbParticles": 90,
+      "spawnMode": "time",
+      "delay": 0,
+      "particlesLifetime": [
+        0.6,
+        1.2
+      ],
+      "startPositionMin": [
+        -0.3,
+        -0.85,
+        -0.3
+      ],
+      "startPositionMax": [
+        0.3,
+        0.85,
+        0.3
+      ],
+      "startRotationMin": [
+        0,
+        0,
+        0
+      ],
+      "startRotationMax": [
+        0,
+        0,
+        6.28
+      ],
+      "rotationSpeedMin": [
+        0,
+        0,
+        -1
+      ],
+      "rotationSpeedMax": [
+        0,
+        0,
+        1
+      ],
+      "directionMin": [
+        -0.3,
+        1,
+        -0.3
+      ],
+      "directionMax": [
+        0.3,
+        1,
+        0.3
+      ],
+      "size": [
+        0.04,
+        0.09
+      ],
+      "speed": [
+        0.4,
+        1.4
+      ],
+      "colorStart": [
+        "#ffb347",
+        "#ff6a1a"
+      ],
+      "colorEnd": [
+        "#ff3b1a",
+        "#6b0d05"
+      ],
+      "useLocalDirection": false
+    }
+  ]
+}

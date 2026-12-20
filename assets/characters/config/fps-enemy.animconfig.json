@@ -1,0 +1,292 @@
+{
+  "$root": {
+    "$bc": "ENGINE.AnimationConfigResource",
+    "clipOptions": {
+      "Idle": {
+        "loop": "LoopRepeat"
+      },
+      "Jump": {
+        "clampWhenFinished": true,
+        "loop": "LoopOnce"
+      },
+      "Run": {
+        "loop": "LoopRepeat"
+      },
+      "Walk": {
+        "loop": "LoopRepeat"
+      },
+      "RunBackward": {
+        "loop": "LoopRepeat"
+      },
+      "StrafeLeft": {
+        "loop": "LoopRepeat"
+      },
+      "StrafeRight": {
+        "loop": "LoopRepeat"
+      },
+      "Pistol_Idle_Loop": {
+        "loop": "LoopRepeat"
+      },
+      "Pistol_Shoot": {
+        "loop": "LoopOnce"
+      },
+      "Pistol_Reload": {
+        "loop": "LoopOnce"
+      },
+      "Hit_Chest": {
+        "loop": "LoopOnce"
+      }
+    },
+    "events": {
+      "Run": [
+        {
+          "name": "footstep",
+          "tag": "left",
+          "time": 0.15
+        },
+        {
+          "name": "footstep",
+          "tag": "right",
+          "time": 0.65
+        }
+      ],
+      "RunBackward": [
+        {
+          "name": "footstep",
+          "tag": "left",
+          "time": 0.2
+        },
+        {
+          "name": "footstep",
+          "tag": "right",
+          "time": 0.7
+        }
+      ]
+    },
+    "externalAnimationSources": [
+      {
+        "url": "@engine/assets/character/mannequin.glb",
+        "skeletonProfile": "@engine/assets/animation-profiles/sandbox.skeleton-profile.json"
+      },
+      {
+        "url": "@project/assets/models/ual-combat.glb",
+        "skeletonProfile": "@engine/assets/animation-profiles/rigodotify.skeleton-profile.json"
+      }
+    ],
+    "targetSkeletonProfile": "@engine/assets/animation-profiles/sandbox.skeleton-profile.json",
+    "initialState": "idle",
+    "oneShotClips": [
+      "Jump",
+      "StrafeRight",
+      "Pistol_Shoot",
+      "Pistol_Reload",
+      "Hit_Chest"
+    ],
+    "parameters": {
+      "back": 0,
+      "forward": 0,
+      "isJumping": false,
+      "isRunning": false,
+      "left": 0,
+      "right": 0,
+      "aim": false,
+      "aimReload": false,
+      "aimShoot": false
+    },
+    "masks": {
+      "UpperBody": {
+        "selectorType": "role",
+        "include": [
+          "Spine",
+          "Chest",
+          "UpperChest",
+          "Neck",
+          "Head",
+          "LeftShoulder",
+          "LeftUpperArm",
+          "LeftLowerArm",
+          "LeftHand",
+          "RightShoulder",
+          "RightUpperArm",
+          "RightLowerArm",
+          "RightHand"
+        ]
+      }
+    },
+    "layer": {
+      "id": "AimUpperBody",
+      "mode": "override",
+      "mask": "UpperBody",
+      "enabled": false,
+      "weight": 0,
+      "initialState": "pistolIdle",
+      "states": {
+        "pistolIdle": {
+          "clip": "Pistol_Idle_Loop",
+          "clipOptions": {},
+          "transitions": [
+            {
+              "blendDuration": 0.1,
+              "condition": {
+                "aimShoot": true
+              },
+              "to": "pistolShoot"
+            }
+          ]
+        },
+        "pistolShoot": {
+          "clip": "Pistol_Shoot",
+          "clipOptions": {},
+          "transitions": [
+            {
+              "blendDuration": 0.1,
+              "condition": {
+                "aimShoot": false
+              },
+              "to": "pistolIdle"
+            }
+          ]
+        }
+      }
+    },
+    "states": {
+      "idle": {
+        "clip": "Idle",
+        "transitions": [
+          {
+            "blendDuration": 0.2,
+            "condition": {
+              "isJumping": false,
+              "isRunning": true
+            },
+            "to": "walk"
+          },
+          {
+            "blendDuration": 0.2,
+            "condition": {
+              "isJumping": true
+            },
+            "to": "jump"
+          }
+        ]
+      },
+      "jump": {
+        "clip": "Jump",
+        "transitions": [
+          {
+            "blendDuration": 0.2,
+            "condition": {
+              "isJumping": false,
+              "isRunning": false
+            },
+            "to": "idle"
+          },
+          {
+            "blendDuration": 0.2,
+            "condition": {
+              "isJumping": false,
+              "isRunning": true
+            },
+            "to": "walk"
+          }
+        ]
+      },
+      "walk": {
+        "blend": [
+          {
+            "clip": "Walk",
+            "weightParam": "forward"
+          },
+          {
+            "clip": "RunBackward",
+            "weightParam": "back"
+          },
+          {
+            "clip": "StrafeRight",
+            "weightParam": "right"
+          },
+          {
+            "clip": "StrafeLeft",
+            "weightParam": "left"
+          }
+        ],
+        "transitions": [
+          {
+            "blendDuration": 0.2,
+            "condition": {
+              "isJumping": false,
+              "isRunning": false
+            },
+            "to": "idle"
+          },
+          {
+            "blendDuration": 0.2,
+            "condition": {
+              "isJumping": true
+            },
+            "to": "jump"
+          },
+          {
+            "blendDuration": 0.25,
+            "condition": {
+              "isJumping": false,
+              "forward": {
+                "greaterThanOrEqual": 3.5
+              }
+            },
+            "to": "run"
+          }
+        ]
+      },
+      "run": {
+        "blend": [
+          {
+            "clip": "Run",
+            "weightParam": "forward"
+          },
+          {
+            "clip": "RunBackward",
+            "weightParam": "back"
+          },
+          {
+            "clip": "StrafeRight",
+            "weightParam": "right"
+          },
+          {
+            "clip": "StrafeLeft",
+            "weightParam": "left"
+          }
+        ],
+        "transitions": [
+          {
+            "blendDuration": 0.2,
+            "condition": {
+              "isJumping": false,
+              "isRunning": false
+            },
+            "to": "idle"
+          },
+          {
+            "blendDuration": 0.2,
+            "condition": {
+              "isJumping": true
+            },
+            "to": "jump"
+          },
+          {
+            "blendDuration": 0.25,
+            "condition": {
+              "isJumping": false,
+              "isRunning": true,
+              "forward": {
+                "lessThan": 3
+              }
+            },
+            "to": "walk"
+          }
+        ]
+      }
+    }
+  },
+  "$version": 2
+}

@@ -1,0 +1,36 @@
+{
+  "$root": {
+    "$bc": "THREE.MeshStandardMaterial",
+    "emissive": {
+      "$bc": "c",
+      "_": [
+        0.964686,
+        0.708376,
+        0.002732
+      ]
+    },
+    "emissiveIntensity": 0,
+    "map": {
+      "$bc": "ENGINE.UrlTexture",
+      "$uuid": "4727fb3f-cb19-49b2-9ac2-124674be78c2",
+      "colorSpace": "srgb",
+      "url": "@project/assets/textures/T_GridGold_01.jpg",
+      "wrapS": 1000,
+      "wrapT": 1000
+    },
+    "metalness": 0.62,
+    "name": "M_Crate_01",
+    "roughnessMap": {
+      "$bc": "ENGINE.UrlTexture",
+      "$uuid": "8c611b51-629d-4aa4-bbc5-f1edff0a5aa1",
+      "url": "@project/assets/textures/T_Grunge01_R.jpg",
+      "wrapS": 1000,
+      "wrapT": 1000
+    },
+    "userData": {
+      "exporterVersion": "1.34.0"
+    },
+    "uuid": "2ad6572c-92be-4ff9-a13a-3bde1b2e9cd8"
+  },
+  "$version": 2
+}

@@ -1,0 +1,85 @@
+{
+  "$root": {
+    "$bc": "ENGINE.Prefab",
+    "$uuid": "a1b2c3d4e5f60701",
+    "rootNode": {
+      "$bc": "GAME.FpsHealthPickupNode",
+      "children": [
+        {
+          "$bc": "ENGINE.MeshNode",
+          "children": [],
+          "geometry": {
+            "$bc": "THREE.BoxGeometry",
+            "_": [
+              0.4,
+              0.4,
+              0.4
+            ]
+          },
+          "material": {
+            "$bc": "THREE.MeshStandardMaterial",
+            "color": {
+              "$bc": "c",
+              "_": [
+                0.015996,
+                0.723055,
+                0.057805
+              ]
+            },
+            "emissive": {
+              "$bc": "c",
+              "_": [
+                0.005605,
+                0.057805,
+                0.015996
+              ]
+            }
+          },
+          "name": "HealthMesh",
+          "nodeId": 14815,
+          "physicsOptions": {
+            "collisionProfile": "NoCollision"
+          },
+          "prefabId": "d1514b16d2673c25"
+        },
+        {
+          "$bc": "ENGINE.TriggerZoneNode",
+          "children": [],
+          "filter": "playerOnly",
+          "material": {
+            "$bc": "THREE.MeshBasicMaterial",
+            "color": {
+              "$bc": "c",
+              "_": [
+                0,
+                1,
+                0
+              ]
+            },
+            "opacity": 0.5,
+            "transparent": true,
+            "wireframe": true
+          },
+          "name": "HealthTrigger",
+          "nodeId": 7752,
+          "physicsOptions": {
+            "collisionProfile": "Trigger"
+          },
+          "prefabId": "91876923611d5eed",
+          "scale": {
+            "$bc": "v3",
+            "_": [
+              1.2,
+              1.2,
+              1.2
+            ]
+          }
+        }
+      ],
+      "name": "health-pickup",
+      "nodeId": 3606,
+      "prefabId": "6a57e53261b92640"
+    }
+  },
+  "$version": 3
+}

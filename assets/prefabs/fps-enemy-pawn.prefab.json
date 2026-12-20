@@ -1,0 +1,158 @@
+{
+  "$objects": [
+    {
+      "$bc": "ENGINE.SceneNode",
+      "$id": 1,
+      "$value": {
+        "children": [
+          {
+            "$ref": 2
+          }
+        ],
+        "name": "CameraPivot",
+        "nodeId": 27775,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            0,
+            0.72,
+            0
+          ]
+        },
+        "prefabId": "f1b72fd2c920b59d"
+      }
+    },
+    {
+      "$bc": "THREE.PerspectiveCamera",
+      "$id": 2,
+      "$value": {
+        "name": "Camera"
+      }
+    },
+    {
+      "$bc": "ENGINE.NpcMovementNode",
+      "$id": 3,
+      "$value": {
+        "children": [],
+        "jumpSpeed": 0,
+        "lookRightSpeed": 10,
+        "lookUpSpeed": 0,
+        "maxSpeed": 5,
+        "midAirAccelerationLambda": 100,
+        "midAirDecelerationLambda": 10,
+        "name": "MovementComponent",
+        "nodeId": 16180,
+        "prefabId": "5d7e19caf401d242",
+        "replicated": true
+      }
+    }
+  ],
+  "$root": {
+    "$bc": "ENGINE.Prefab",
+    "$uuid": "13879f6c140c3be0",
+    "rootNode": {
+      "$bc": "GAME.FpsEnemyPawn",
+      "camera": {
+        "$ref": 2
+      },
+      "cameraPivot": {
+        "$ref": 1
+      },
+      "children": [
+        {
+          "$bc": "ENGINE.MeshNode",
+          "children": [
+            {
+              "$ref": 1
+            },
+            {
+              "$bc": "ENGINE.AnimationStateMachineNode",
+              "children": [],
+              "configUrl": "@project/assets/characters/config/fps-enemy.animconfig.json",
+              "name": "AnimationComponent",
+              "nodeId": 16850,
+              "prefabId": "60e39e20b59314bd"
+            },
+            {
+              "$bc": "GAME.FpsPlayerStatsNode",
+              "children": [],
+              "healthRegen": 0,
+              "name": "Stats",
+              "nodeId": 20397,
+              "prefabId": "b8e624fb7046ffa6"
+            },
+            {
+              "$bc": "ENGINE.BehaviorTreeNode",
+              "behaviorTreePath": "@project/assets/ai/enemy-behavior.json",
+              "children": [],
+              "name": "BehaviorTree",
+              "nodeId": 29848,
+              "prefabId": "1e86f497183e4fc5"
+            }
+          ],
+          "geometry": {
+            "$bc": "THREE.CapsuleGeometry",
+            "_": [
+              0.45,
+              0.9,
+              4,
+              8
+            ]
+          },
+          "name": "RootComponent",
+          "nodeId": 49213,
+          "physicsOptions": {
+            "collisionProfile": "Character",
+            "contributeToParentCollider": true,
+            "motionType": "kinematicPositionBased"
+          },
+          "prefabId": "04f1c7d354693091",
+          "selfHidden": true
+        },
+        {
+          "$ref": 3
+        },
+        {
+          "$bc": "ENGINE.ModelMeshNode",
+          "castShadow": true,
+          "children": [],
+          "modelMaterial": "@project/assets/materials/enemy.material.json",
+          "modelUrl": "@engine/assets/character/mannequin.glb",
+          "name": "MeshNode",
+          "nodeId": 51877,
+          "physicsOptions": {
+            "enabled": false
+          },
+          "position": {
+            "$bc": "v3",
+            "_": [
+              0,
+              -0.9,
+              0
+            ]
+          },
+          "prefabId": "7c4e2a9d1b6f3085",
+          "rotation": {
+            "$bc": "e",
+            "_": [
+              0,
+              3.141593,
+              0
+            ]
+          }
+        }
+      ],
+      "movementNode": {
+        "$ref": 3
+      },
+      "name": "fps-enemy-pawn",
+      "nodeId": 24308,
+      "physicsOptions": {
+        "collisionProfile": "Character",
+        "motionType": "kinematicPositionBased"
+      },
+      "prefabId": "eff366ee5d955a5a"
+    }
+  },
+  "$version": 3
+}

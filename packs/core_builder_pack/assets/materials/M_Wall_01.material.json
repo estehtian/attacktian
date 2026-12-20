@@ -1,0 +1,36 @@
+{
+  "$root": {
+    "$bc": "THREE.MeshStandardMaterial",
+    "color": {
+      "$bc": "c",
+      "_": [
+        0.603827,
+        0.603827,
+        0.603827
+      ]
+    },
+    "map": {
+      "$bc": "ENGINE.UrlTexture",
+      "$uuid": "cea8f2c9-b595-4ede-a821-aa8af709831f",
+      "colorSpace": "srgb",
+      "url": "@engine/assets/textures/T_Grid_10x10_White.png",
+      "wrapS": 1000,
+      "wrapT": 1000
+    },
+    "metalness": 0.189091,
+    "name": "M_Wall_01",
+    "roughness": 0.63,
+    "roughnessMap": {
+      "$bc": "ENGINE.UrlTexture",
+      "$uuid": "20f583a6-d52f-4ffb-b338-f7d364a4b2ed",
+      "url": "@project/assets/textures/T_GridGrunge01_R.jpg",
+      "wrapS": 1000,
+      "wrapT": 1000
+    },
+    "userData": {
+      "exporterVersion": "1.34.0"
+    },
+    "uuid": "7197870a-3da7-4d18-acba-db67d9112224"
+  },
+  "$version": 2
+}

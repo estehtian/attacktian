@@ -1,0 +1,18 @@
+{
+  "$version": 2,
+  "$root": {
+    "uuid": "3b7d1f0e-6c2a-4e58-9a41-8f2d5c7e9b13",
+    "name": "enemy",
+    "color": {
+      "_": [
+        0.18,
+        0.03,
+        0.03
+      ],
+      "$bc": "c"
+    },
+    "roughness": 0.55,
+    "metalness": 0.1,
+    "$bc": "THREE.MeshStandardMaterial"
+  }
+}

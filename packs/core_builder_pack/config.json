@@ -1,0 +1,12 @@
+{
+  "type": "asset-pack",
+  "id": "core-builder-pack",
+  "name": "core_builder_pack",
+  "description": "Modular builder kit with structural pieces (walls, floors, arches, ramps, stairs), props, and a character mannequin.",
+  "version": "1.0.0",
+  "tags": ["builder", "modular", "structures", "props"],
+  "contents": {
+    "assets": 61,
+    "scripts": 2
+  }
+}

@@ -1,0 +1,229 @@
+/*
+ * MenuPanel — full-screen menu overlay shell.
+ * Tokens align with Game UI Kit (customization.md).
+ */
+
+.fps-menu-panel {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 10010;
+  pointer-events: auto;
+  font-family: 'Inter', sans-serif;
+  color: #e8eaed;
+  box-sizing: border-box;
+}
+
+.fps-menu-panel[data-overlay='gradient'] {
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.45) 0%, rgba(10, 18, 30, 0.55) 100%);
+}
+
+.fps-menu-panel[data-overlay='dim'] {
+  background: rgba(0, 0, 0, 0.72);
+  backdrop-filter: blur(4px);
+}
+
+.fps-menu-panel[data-overlay='heavy'] {
+  background: rgba(0, 0, 0, 0.88);
+}
+
+.fps-menu-panel[data-overlay='none'] {
+  background: transparent;
+}
+
+.fps-menu-panel__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: min(340px, calc(100% - 48px));
+  padding: 17px;
+  gap: 12px;
+  box-sizing: border-box;
+}
+
+.fps-menu-panel__brand {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.fps-menu-panel__brand:empty,
+.fps-menu-panel__brand[data-empty='true'] {
+  display: none;
+  margin: 0;
+}
+
+.fps-menu-panel__brand-title {
+  margin: 0;
+  font-size: 72px;
+  font-weight: 900;
+  letter-spacing: 8px;
+  text-transform: uppercase;
+  line-height: 1.1;
+  background: linear-gradient(135deg, #4a9eff, #9d4edd);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.fps-menu-panel__brand-subtitle {
+  margin: 4px 0 0;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 16px;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: #6b7280;
+}
+
+.fps-menu-panel__brand-subtitle:empty {
+  display: none;
+}
+
+.fps-menu-panel__title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 28px;
+  letter-spacing: -0.44px;
+  color: #e8eaed;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.fps-menu-panel__title:empty {
+  display: none;
+}
+
+.fps-menu-panel__title[data-size='hero'] {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -1px;
+  text-shadow: 0 2px 20px rgba(0, 0, 0, 0.5);
+}
+
+.fps-menu-panel__subtitle {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: -0.15px;
+  color: #a8adb8;
+  text-align: center;
+}
+
+.fps-menu-panel__subtitle:empty {
+  display: none;
+}
+
+.fps-menu-panel__body {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.fps-menu-panel__body:empty {
+  display: none;
+}
+
+.fps-menu-panel__actions {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.fps-menu-panel__actions:empty {
+  display: none;
+}
+
+.fps-menu-panel__actions .ui-button {
+  width: 100%;
+}
+
+.fps-menu-panel__build {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+}
+
+/* Options field chrome (custom range inputs hosted in body slot) */
+.fps-menu-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+.fps-menu-field__label {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 16px;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: #a8adb8;
+}
+
+.fps-menu-field__row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.fps-menu-field__row input[type='range'] {
+  flex: 1;
+  accent-color: #4a9eff;
+}
+
+.fps-menu-field__value {
+  width: 40px;
+  text-align: right;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 18px;
+  color: #a8adb8;
+}
+
+/* Match result stat list (MatchEndHUD) */
+.fps-match-stats {
+  width: 100%;
+  margin: 0 0 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.fps-match-stats:empty {
+  display: none;
+}
+
+.fps-match-stats__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.fps-match-stats__label {
+  margin: 0;
+  font-size: 12px;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: #a8adb8;
+}
+
+.fps-match-stats__value {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: #ffffff;
+}

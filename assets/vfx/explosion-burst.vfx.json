@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "name": "explosionBurst",
+  "particles": [
+    {
+      "nbParticles": 3000,
+      "gravity": [0, -5, 0],
+      "renderMode": "billboard",
+      "intensity": 5,
+      "appearance": "circular",
+      "easeFunction": "easeOutCubic",
+      "fadeAlpha": [0.8, 0.2],
+      "fadeSize": [0.5, 0.1],
+      "blendingMode": "additive"
+    }
+  ],
+  "emitters": [
+    {
+      "particlesIndex": 0,
+      "loop": false,
+      "duration": 0.1,
+      "nbParticles": 200,
+      "spawnMode": "burst",
+      "delay": 0,
+      "particlesLifetime": [0.5, 1.5],
+      "startPositionMin": [0, 0, 0],
+      "startPositionMax": [0, 0, 0],
+      "startRotationMin": [0, 0, 0],
+      "startRotationMax": [6.28, 0, 0],
+      "rotationSpeedMin": [-3, 0, -3],
+      "rotationSpeedMax": [3, 0, 3],
+      "directionMin": [-1, 0.2, -1],
+      "directionMax": [1, 2, 1],
+      "size": [0.15, 0.3],
+      "speed": [4, 8],
+      "colorStart": ["#ffaa00", "#ff6600"],
+      "colorEnd": ["#ff0000", "#660000"],
+      "useLocalDirection": false
+    }
+  ]
+}
+

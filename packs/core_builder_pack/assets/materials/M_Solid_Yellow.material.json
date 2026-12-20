@@ -1,0 +1,17 @@
+{
+  "$root": {
+    "$bc": "THREE.MeshStandardMaterial",
+    "color": {
+      "$bc": "c",
+      "_": [
+        1,
+        0.423268,
+        0
+      ]
+    },
+    "name": "M_Solid_Yellow",
+    "roughness": 0.35,
+    "uuid": "745b670f-46eb-4226-8472-0db5f0896085"
+  },
+  "$version": 2
+}

@@ -1,0 +1,38 @@
+{
+  "name": "FPS Enemy AI",
+  "description": "Shoot the nearest player when it is in sight and in the weapon's attack range; follow it when it is in sight but out of range; otherwise patrol the waypoints. The three branches' conditions never pass together, and attached conditions are re-checked on every tick, so a running branch stops as soon as another should run. The follow distance (7 m) must stay below every weapon's enemyAttackRange in src/const.ts, or an enemy stops short of shooting range.",
+  "rootNode": {
+    "type": "Selector",
+    "name": "Root",
+    "children": [
+      {
+        "type": "HitscanShoot",
+        "name": "Shoot",
+        "conditions": [
+          { "type": "CanSeeTarget", "maxDistance": 20, "eyeHeightOffset": 0.7, "targetHeightOffset": 0.3 },
+          { "type": "IsPlayerInAttackRange" }
+        ]
+      },
+      {
+        "type": "FollowTarget",
+        "name": "Chase",
+        "followDistance": 7,
+        "continueAfterReached": true,
+        "conditions": [
+          { "type": "CanSeeTarget", "maxDistance": 20, "eyeHeightOffset": 0.7, "targetHeightOffset": 0.3 },
+          { "type": "IsPlayerInAttackRange", "invert": true }
+        ]
+      },
+      {
+        "type": "WaypointPatrol",
+        "name": "Patrol",
+        "minWaitTime": 1.0,
+        "maxWaitTime": 2.5,
+        "stopDistance": 1.5,
+        "conditions": [
+          { "type": "CanSeeTarget", "maxDistance": 20, "eyeHeightOffset": 0.7, "targetHeightOffset": 0.3, "invert": true }
+        ]
+      }
+    ]
+  }
+}

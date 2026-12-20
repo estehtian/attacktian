@@ -1,0 +1,9 @@
+{
+  "$root": {
+    "$bc": "ENGINE.NavigationSettings",
+    "walkableClimb": 2,
+    "walkableRadius": 4,
+    "walkableSlopeAngle": 50
+  },
+  "$version": 3
+}

@@ -1,0 +1,26 @@
+{
+  "$root": {
+    "$bc": "ENGINE.AnimationConfigResource",
+    "clipOptions": {
+      "Pistol_Idle_Loop": {
+        "loop": "LoopRepeat"
+      }
+    },
+    "externalAnimationSources": [
+      {
+        "url": "@project/assets/models/ual-combat.glb",
+        "skeletonProfile": "@engine/assets/animation-profiles/rigodotify.skeleton-profile.json"
+      }
+    ],
+    "targetSkeletonProfile": "@engine/assets/animation-profiles/sandbox.skeleton-profile.json",
+    "initialState": "hold",
+    "parameters": {},
+    "states": {
+      "hold": {
+        "clip": "Pistol_Idle_Loop",
+        "transitions": []
+      }
+    }
+  },
+  "$version": 2
+}

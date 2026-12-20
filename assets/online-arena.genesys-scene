@@ -1,0 +1,3411 @@
+{
+  "$objects": [
+    {
+      "$bc": "THREE.DirectionalLight",
+      "$id": 1,
+      "$value": {
+        "_": [
+          {
+            "$bc": "c",
+            "_": [
+              0.896269,
+              0.822786,
+              0.584078
+            ]
+          },
+          10
+        ]
+      }
+    },
+    {
+      "$bc": "THREE.HemisphereLight",
+      "$id": 2,
+      "$value": {
+        "_": [
+          {
+            "$bc": "c",
+            "_": [
+              0.64448,
+              0.62396,
+              0.887923
+            ]
+          },
+          {
+            "$bc": "c",
+            "_": [
+              0.947307,
+              0.838799,
+              0.83077
+            ]
+          },
+          1
+        ]
+      }
+    },
+    {
+      "$bc": "THREE.AmbientLight",
+      "$id": 3,
+      "$value": {
+        "_": [
+          {
+            "$bc": "c",
+            "_": [
+              1,
+              0.730461,
+              0.003035
+            ]
+          },
+          0
+        ]
+      }
+    }
+  ],
+  "$root": {
+    "$bc": "ENGINE.World",
+    "children": [
+      {
+        "$bc": "ENGINE.DirectionalLightNode",
+        "castShadow": true,
+        "children": [
+          {
+            "$ref": 1
+          }
+        ],
+        "drivesSky": true,
+        "editorData": {
+          "hidden": false
+        },
+        "light": {
+          "$ref": 1
+        },
+        "name": "Directional Light",
+        "nodeId": 25945,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            33,
+            26.64,
+            36.95
+          ]
+        },
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            2.229957,
+            -0.44422,
+            2.522682
+          ]
+        },
+        "shadowBias": -0.001,
+        "shadowCameraBottom": -100,
+        "shadowCameraLeft": -100,
+        "shadowCameraRight": 100,
+        "shadowCameraTop": 100,
+        "shadowFar": 200,
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "cfe05433-9edc-4dfe-a535-c71f33e92d78"
+      },
+      {
+        "$bc": "ENGINE.PlayerStart",
+        "$initOptions": {},
+        "children": {
+          "$length": 2
+        },
+        "editorData": {
+          "hidden": false
+        },
+        "name": "PlayerStart_4",
+        "nodeId": 55515,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            4.7,
+            4.7,
+            -16.1
+          ]
+        },
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            -3.141592,
+            0,
+            3.141592
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "003eae0d37a591ee"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelMaterial": "@project/packs/core_builder_pack/assets/materials/M_Floor_Dynamic.material.json",
+        "modelUrl": "@project/assets/models/SM_Wall_400x400.glb",
+        "name": "GLTFMesh_361",
+        "nodeId": 44361,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            -17,
+            0,
+            0
+          ]
+        },
+        "receiveShadow": true,
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "48922da0-65a7-4e77-a27a-c84665963a13"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelMaterial": "@project/packs/core_builder_pack/assets/materials/M_Floor_Dynamic.material.json",
+        "modelUrl": "@project/assets/models/SM_Wall_400x200.glb",
+        "name": "GLTFMesh_379",
+        "nodeId": 62778,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            7,
+            0,
+            0
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            3.141592,
+            0,
+            -1.570796
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "7d0c0427-d8cc-485d-807a-3cc101004b9b"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelMaterial": "@project/packs/core_builder_pack/assets/materials/M_Floor_Dynamic.material.json",
+        "modelUrl": "@project/assets/models/SM_Ramp_400x400.glb",
+        "name": "GLTFMesh_392",
+        "nodeId": 8409,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            -17,
+            2,
+            -13
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            0,
+            -1.570796,
+            0
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "0c273b57-2978-41d3-bdf9-c87bd5938a42"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelMaterial": "@project/packs/core_builder_pack/assets/materials/M_Floor_Dynamic.material.json",
+        "modelUrl": "@project/assets/models/SM_Ramp_400x400.glb",
+        "name": "GLTFMesh_393",
+        "nodeId": 30517,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            -13,
+            2,
+            -1
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            0,
+            1.570796,
+            0
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "1bd88587-d6fa-4c32-8de1-8672b5235f9a"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelMaterial": "@project/packs/core_builder_pack/assets/materials/M_Floor_Dynamic.material.json",
+        "modelUrl": "@project/assets/models/SM_Ramp_400x400.glb",
+        "name": "GLTFMesh_394",
+        "nodeId": 21772,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            -5,
+            2,
+            4
+          ]
+        },
+        "receiveShadow": true,
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "edc76437-7320-402a-8873-0c996f453904"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelMaterial": "@project/packs/core_builder_pack/assets/materials/M_Floor_Dynamic.material.json",
+        "modelUrl": "@project/assets/models/SM_Ramp_400x400.glb",
+        "name": "GLTFMesh_395",
+        "nodeId": 17311,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            11,
+            2,
+            0
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            3.141592,
+            0,
+            3.141592
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "d482cee3-0ebd-4917-a5e3-8867688ab044"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelMaterial": "@project/packs/core_builder_pack/assets/materials/M_Floor_Dynamic.material.json",
+        "modelUrl": "@project/assets/models/SM_Wall_400x200.glb",
+        "name": "GLTFMesh_396",
+        "nodeId": 36868,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            -5.005,
+            0,
+            0
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            3.141592,
+            0,
+            -1.570796
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "b3ba8c09-a2ff-4d58-b865-71ed416e3794"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "description": "",
+          "hidden": false
+        },
+        "modelMaterial": "@project/packs/core_builder_pack/assets/materials/M_Floor_Dynamic.material.json",
+        "modelUrl": "@project/assets/models/SM_Floor_400x400.glb",
+        "name": "Floor Tile (8,7)",
+        "nodeId": 57430,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            -17,
+            1,
+            -5
+          ]
+        },
+        "receiveShadow": true,
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "5d2e3144-cb80-47a2-84db-ce4481d9ce26"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelMaterial": "@project/packs/core_builder_pack/assets/materials/M_Floor_Dynamic.material.json",
+        "modelUrl": "@project/assets/models/SM_Ramp_400x400.glb",
+        "name": "GLTFMesh_585",
+        "nodeId": 57145,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            -13,
+            0,
+            -5
+          ]
+        },
+        "receiveShadow": true,
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "2e8094bf-fdfd-458f-8cb7-1c963573d783"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelMaterial": "@project/packs/core_builder_pack/assets/materials/M_Floor_Dynamic.material.json",
+        "modelUrl": "@project/assets/models/SM_Wall_400x200.glb",
+        "name": "GLTFMesh_586",
+        "nodeId": 44686,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            -13,
+            0,
+            -5
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            1.570796,
+            1.570796,
+            0
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "ceaffd11-ae38-4e3b-8ba0-fd6f1f76f45b"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelMaterial": "@project/packs/core_builder_pack/assets/materials/M_Floor_Dynamic.material.json",
+        "modelUrl": "@project/assets/models/SM_Wall_400x200.glb",
+        "name": "GLTFMesh_587",
+        "nodeId": 10198,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            -13,
+            0,
+            -13
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            1.570796,
+            1.570796,
+            0
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "3f75f0fe-dd74-492d-a844-aa876b4bdf1f"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelMaterial": "@project/packs/core_builder_pack/assets/materials/M_Floor_Dynamic.material.json",
+        "modelUrl": "@project/assets/models/SM_Wall_400x200.glb",
+        "name": "GLTFMesh_588",
+        "nodeId": 56429,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            -17.01,
+            0,
+            -12.99
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            -3.141592,
+            0,
+            -1.570796
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "7235fecf-8978-481b-827a-d2d5b1066897"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelUrl": "@engine/assets/models/SM_ChamferCube.glb",
+        "name": "GLTFMesh_589",
+        "nodeId": 42997,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            14.4,
+            4,
+            -15.07
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            0,
+            -0.174533,
+            0
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "46475193-b622-4fe4-8d81-d6908c0dbcb2"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelUrl": "@engine/assets/models/SM_ChamferCube.glb",
+        "name": "GLTFMesh_590",
+        "nodeId": 41302,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            15.45,
+            4,
+            -15.91
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            0,
+            0.349066,
+            0
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "91eb6f02-6438-4d64-b02d-bffea78da74e"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelUrl": "@engine/assets/models/SM_ChamferCube.glb",
+        "name": "GLTFMesh_591",
+        "nodeId": 14674,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            14.8,
+            5,
+            -15.63
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            0,
+            -0.523599,
+            0
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "ff2ebe73-6043-4223-80a3-37f03810a2cf"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelUrl": "@engine/assets/models/SM_ChamferCube.glb",
+        "name": "GLTFMesh_592",
+        "nodeId": 18078,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            -11.011282,
+            4,
+            -16.252868
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            0,
+            -0.349066,
+            0
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "f780f347-2076-4fa2-a728-c8d1d5ddc898"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelUrl": "@engine/assets/models/SM_ChamferCube.glb",
+        "name": "GLTFMesh_593",
+        "nodeId": 34913,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            -11.108718,
+            5.01,
+            -16.21
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            0,
+            0.523599,
+            0
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "158a332b-5759-4763-a464-d63a8c92d61f"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelUrl": "@engine/assets/models/SM_ChamferCube.glb",
+        "name": "GLTFMesh_594",
+        "nodeId": 40557,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            8.572222,
+            -0.033333,
+            -10.793457
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            3.141592,
+            1.047198,
+            3.141592
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "9235db27-32f8-4e89-9928-fee3a242bb3b"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelUrl": "@engine/assets/models/SM_ChamferCube.glb",
+        "name": "GLTFMesh_595",
+        "nodeId": 56167,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            7.355556,
+            -0.033333,
+            -10.5
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            0,
+            0.174533,
+            0
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "928b1975-19f3-4a9e-a315-e6191aa0818a"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelUrl": "@engine/assets/models/SM_ChamferCube.glb",
+        "name": "GLTFMesh_596",
+        "nodeId": 20287,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            8.072222,
+            0.966667,
+            -10.6
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            0,
+            -0.349066,
+            0
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "a7b619a9-a588-4be1-adea-bd3eabc2db89"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelUrl": "@engine/assets/models/SM_ChamferCube.glb",
+        "name": "GLTFMesh_597",
+        "nodeId": 36281,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            15.64,
+            0,
+            -1.507778
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            0,
+            0.523599,
+            0
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "95a3bdbb-3bbd-4e89-a684-1929760933ca"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelUrl": "@engine/assets/models/SM_ChamferCube.glb",
+        "name": "GLTFMesh_598",
+        "nodeId": 61689,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            14.48,
+            0,
+            -0.97
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            0,
+            -0.523599,
+            0
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "2000577b-24d5-4db8-9d42-a5ac683930a0"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelUrl": "@engine/assets/models/SM_ChamferCube.glb",
+        "name": "GLTFMesh_599",
+        "nodeId": 22737,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            -10.57,
+            4,
+            1.65
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            0,
+            0.349066,
+            0
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "b82d81c5-6613-4c4f-9d92-7de57c5fe214"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelUrl": "@engine/assets/models/SM_ChamferCube.glb",
+        "name": "GLTFMesh_600",
+        "nodeId": 10581,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            -10.57,
+            5,
+            1.61
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            0,
+            -0.174533,
+            0
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "6a9cfb48-a1fc-449a-8347-5e30006ba62a"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelUrl": "@engine/assets/models/SM_ChamferCube.glb",
+        "name": "GLTFMesh_601",
+        "nodeId": 29905,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            -12.38,
+            0,
+            6.2
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            0,
+            0.349066,
+            0
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "923afe06-4f06-478d-adcb-6b5cdbacf7bf"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelUrl": "@engine/assets/models/SM_ChamferCube.glb",
+        "name": "GLTFMesh_602",
+        "nodeId": 61927,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            -12.11,
+            0,
+            4.94
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            0,
+            -0.523599,
+            0
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "27d84ab0-6527-41c5-a232-3b644acc7784"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelUrl": "@engine/assets/models/SM_ChamferCube.glb",
+        "name": "GLTFMesh_603",
+        "nodeId": 65202,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            -12.22,
+            1,
+            5.54
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            0,
+            -0.523599,
+            0
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "f7945224-abb3-44f6-9044-affa8ae08449"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelUrl": "@engine/assets/models/SM_ChamferCube.glb",
+        "name": "GLTFMesh_604",
+        "nodeId": 50349,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            18.02,
+            4,
+            12.86
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            0,
+            -0.349066,
+            0
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "beb98753-fc25-4e52-a860-f2750afe1422"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelUrl": "@engine/assets/models/SM_ChamferCube.glb",
+        "name": "GLTFMesh_605",
+        "nodeId": 35957,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            16.87,
+            4,
+            13.04
+          ]
+        },
+        "receiveShadow": true,
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "fbbe78ad-4c06-4a2e-8b7d-1826fb6993f6"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelUrl": "@engine/assets/models/SM_ChamferCube.glb",
+        "name": "GLTFMesh_606",
+        "nodeId": 5799,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            17.52,
+            5,
+            13.02
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            0,
+            -0.698132,
+            0
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "68c9f78a-adec-49c8-be36-5b53a25dd94a"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelMaterial": "@project/assets/materials/solid-yellow.material.json",
+        "modelUrl": "@project/assets/models/SM_Beam_400.glb",
+        "name": "GLTFMesh_607",
+        "nodeId": 37414,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            19.1,
+            4,
+            0.9
+          ]
+        },
+        "receiveShadow": true,
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "01832535-d039-4ab0-b833-f7398a536a4c"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelMaterial": "@project/assets/materials/solid-yellow.material.json",
+        "modelUrl": "@project/assets/models/SM_Beam_400.glb",
+        "name": "GLTFMesh_608",
+        "nodeId": 50213,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            19.1,
+            0,
+            0.9
+          ]
+        },
+        "receiveShadow": true,
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "d4554e54-325d-434c-9edd-8bf734c7b721"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelMaterial": "@project/assets/materials/solid-yellow.material.json",
+        "modelUrl": "@project/assets/models/SM_Beam_400.glb",
+        "name": "GLTFMesh_609",
+        "nodeId": 39802,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            12.9,
+            -0.1,
+            15.1
+          ]
+        },
+        "receiveShadow": true,
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "f3bc190d-795e-4c6a-96f4-a06cc32561e4"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelMaterial": "@project/packs/core_builder_pack/assets/materials/M_Floor_Dynamic.material.json",
+        "modelUrl": "@project/assets/models/SM_Ramp_400x400.glb",
+        "name": "GLTFMesh_612",
+        "nodeId": 19852,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            8,
+            0,
+            5
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            3.141592,
+            0,
+            3.141592
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "bb0d91b1-adab-40a4-b3d6-5214f949ce4c"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelUrl": "@engine/assets/models/SM_ChamferCube.glb",
+        "name": "GLTFMesh_616",
+        "nodeId": 30330,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            -3.208682,
+            0,
+            13.84924
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            0,
+            1.22173,
+            0
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "a9deb95e-4b6d-4073-b0bb-d4f56279d337"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelUrl": "@engine/assets/models/SM_ChamferCube.glb",
+        "name": "GLTFMesh_617",
+        "nodeId": 17233,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            -3.191318,
+            1,
+            13.75076
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            3.141592,
+            0.872665,
+            3.141592
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "2e741784-e711-42fa-bb05-d0e05b36af37"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelMaterial": "@project/packs/core_builder_pack/assets/materials/M_Floor_Dynamic.material.json",
+        "modelUrl": "@project/assets/models/SM_Wall_400x200.glb",
+        "name": "GLTFMesh_618",
+        "nodeId": 20862,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            -5.005,
+            0,
+            4.9
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            -1.570796,
+            -1.570796,
+            0
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "beb7ac72-8891-47ee-9d16-fad32e4547aa"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelMaterial": "@project/packs/core_builder_pack/assets/materials/M_Floor_Dynamic.material.json",
+        "modelUrl": "@project/assets/models/SM_Ramp_400x400.glb",
+        "name": "GLTFMesh_619",
+        "nodeId": 28198,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            -17,
+            0,
+            12
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            0,
+            -1.570796,
+            0
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "554a4cc1-423b-45ac-833e-6c2c966036cb"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelMaterial": "@project/packs/core_builder_pack/assets/materials/M_Floor_Dynamic.material.json",
+        "modelUrl": "@project/assets/models/SM_Floor_Thin_400x400.glb",
+        "name": "GLTFMesh_620",
+        "nodeId": 39507,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            -13.01,
+            2,
+            8.36
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            -1.570796,
+            1.570796,
+            0
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "bfbeed97-f572-407f-9d11-4966c36cd478"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelMaterial": "@project/packs/core_builder_pack/assets/materials/M_Floor_Dynamic.material.json",
+        "modelUrl": "@project/assets/models/SM_Ramp_400x400.glb",
+        "name": "GLTFMesh_621",
+        "nodeId": 21013,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            -17,
+            2,
+            8
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            0,
+            -1.570796,
+            0
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "4c13aec2-20df-4185-9649-68ec6b9f47df"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelMaterial": "@project/packs/core_builder_pack/assets/materials/M_Floor_Dynamic.material.json",
+        "modelUrl": "@project/assets/models/SM_Floor_Thin_400x400.glb",
+        "name": "GLTFMesh_623",
+        "nodeId": 22696,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            -13,
+            2,
+            8
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            3.141592,
+            0,
+            1.570796
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "35d6ede8-ae04-4384-95c2-462647bfb101"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelMaterial": "@project/assets/materials/solid-yellow.material.json",
+        "modelUrl": "@project/assets/models/SM_Beam_400.glb",
+        "name": "GLTFMesh_624",
+        "nodeId": 23576,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            19.1,
+            4,
+            15.1
+          ]
+        },
+        "receiveShadow": true,
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "8477c1c1-5c21-4e69-a206-e7b9648b0162"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelUrl": "@project/assets/models/SM_Beam_400.glb",
+        "name": "GLTFMesh_625",
+        "nodeId": 28098,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            19.1,
+            0,
+            15.1
+          ]
+        },
+        "receiveShadow": true,
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "ff0f0b6f-0020-444d-83c7-68e02bb3cd38"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelMaterial": "@project/packs/core_builder_pack/assets/materials/M_Floor_Dynamic.material.json",
+        "modelUrl": "@project/assets/models/SM_Floor_Thin_400x400.glb",
+        "name": "GLTFMesh_626",
+        "nodeId": 38727,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            21.01,
+            2,
+            -12.64
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            -1.570796,
+            1.570796,
+            0
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "08203a20-9556-416c-9337-cd866e3b515d"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelMaterial": "@project/packs/core_builder_pack/assets/materials/M_Floor_Dynamic.material.json",
+        "modelUrl": "@project/assets/models/SM_Floor_Thin_400x400.glb",
+        "name": "GLTFMesh_627",
+        "nodeId": 8230,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            17.36,
+            2,
+            -13
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            3.141592,
+            0,
+            1.570796
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "b6174e5f-7b6e-4ea9-9dc0-c099a25d25e1"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelMaterial": "@project/packs/core_builder_pack/assets/materials/M_Floor_Dynamic.material.json",
+        "modelUrl": "@project/assets/models/SM_Ramp_400x400.glb",
+        "name": "GLTFMesh_628",
+        "nodeId": 2287,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            17,
+            0,
+            -9
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            0,
+            -1.570796,
+            0
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "fe43ba79-362d-4161-9066-855ee8731392"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelMaterial": "@project/packs/core_builder_pack/assets/materials/M_Floor_Dynamic.material.json",
+        "modelUrl": "@project/assets/models/SM_Ramp_400x400.glb",
+        "name": "GLTFMesh_629",
+        "nodeId": 8340,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            3,
+            0,
+            0
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            0,
+            1.570796,
+            0
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "453ef030-633e-4126-85f6-a73557c85a38"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelMaterial": "@project/packs/core_builder_pack/assets/materials/M_Floor_Dynamic.material.json",
+        "modelUrl": "@project/assets/models/SM_Ramp_400x400.glb",
+        "name": "GLTFMesh_630",
+        "nodeId": 58997,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            7,
+            0,
+            0
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            0,
+            1.570796,
+            0
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "7654e896-adf3-4557-a686-1af20741b826"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelMaterial": "@project/packs/core_builder_pack/assets/materials/M_Floor_Dynamic.material.json",
+        "modelUrl": "@project/assets/models/SM_Ramp_400x400.glb",
+        "name": "GLTFMesh_631",
+        "nodeId": 8778,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            12,
+            2,
+            5
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            3.141592,
+            0,
+            3.141592
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "a1589c3f-d037-4936-8052-20294246253e"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelMaterial": "@project/packs/core_builder_pack/assets/materials/M_Floor_Dynamic.material.json",
+        "modelUrl": "@project/assets/models/SM_Ramp_400x400.glb",
+        "name": "GLTFMesh_632",
+        "nodeId": 37908,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            17,
+            2,
+            -13
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            0,
+            -1.570796,
+            0
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "e6612f74-07e4-4af7-8c59-622599de399f"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelUrl": "@engine/assets/models/SM_ChamferCube.glb",
+        "name": "GLTFMesh_633",
+        "nodeId": 6979,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            -7.211102,
+            0,
+            -16.643692
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            0,
+            1.22173,
+            0
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "9e2cb01d-9b40-4956-adf2-9e1d901c3603"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelUrl": "@engine/assets/models/SM_ChamferCube.glb",
+        "name": "GLTFMesh_634",
+        "nodeId": 46092,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            -5.908898,
+            0,
+            -15.819176
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            3.141592,
+            1.047198,
+            3.141592
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "fac7b8c5-1e5f-467d-9cd7-c73665062779"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelUrl": "@engine/assets/models/SM_ChamferCube.glb",
+        "name": "GLTFMesh_635",
+        "nodeId": 62039,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            14.793871,
+            0,
+            -17.089449
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            0,
+            0.523599,
+            0
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "bedbc6cc-5767-4dc0-a28e-403dc21b691c"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelUrl": "@engine/assets/models/SM_ChamferCube.glb",
+        "name": "GLTFMesh_636",
+        "nodeId": 1928,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            14.846129,
+            1,
+            -16.990551
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            0,
+            -0.349066,
+            0
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "8dae19c8-c42a-4bb5-a7da-8b0e4ee1f81c"
+      },
+      {
+        "$bc": "ENGINE.HemisphereLightNode",
+        "children": [
+          {
+            "$ref": 2
+          }
+        ],
+        "editorData": {
+          "hidden": false
+        },
+        "light": {
+          "$ref": 2
+        },
+        "name": "Actor_12",
+        "nodeId": 37144,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            0,
+            13.9,
+            0
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "e5d2ff2e-0a98-4aab-b1d6-e5dca36acc25"
+      },
+      {
+        "$bc": "ENGINE.AmbientLightNode",
+        "children": [
+          {
+            "$ref": 3
+          }
+        ],
+        "editorData": {
+          "hidden": false
+        },
+        "light": {
+          "$ref": 3
+        },
+        "name": "Actor_13",
+        "nodeId": 30312,
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "7152a696-aa21-4bcc-a840-aca8674bf417"
+      },
+      {
+        "$bc": "ENGINE.SkyNode",
+        "children": {
+          "$length": 1
+        },
+        "cloudDensity": 0.7,
+        "cloudElevation": 0.42,
+        "cloudSpeed": 0.00005,
+        "generateEnvironmentMap": true,
+        "mieDirectionalG": 0.85,
+        "name": "Sky",
+        "nodeId": 48093,
+        "skyMeshScale": 10000,
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "e515232371d59a43"
+      },
+      {
+        "$bc": "ENGINE.MeshNode",
+        "castShadow": true,
+        "children": {
+          "$length": 1
+        },
+        "editorData": {
+          "hidden": false
+        },
+        "material": "@project/assets/materials/M_Floor.material.json",
+        "name": "Mesh_Floor",
+        "nodeId": 23366,
+        "physicsOptions": {
+          "contributeToParentCollider": true
+        },
+        "position": {
+          "$bc": "v3",
+          "_": [
+            1.9,
+            -0.5,
+            -2.4
+          ]
+        },
+        "receiveShadow": true,
+        "scale": {
+          "$bc": "v3",
+          "_": [
+            40,
+            1,
+            42
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "378f235d-7177-4d33-977f-0f83308b5ab0"
+      },
+      {
+        "$bc": "ENGINE.MeshNode",
+        "castShadow": true,
+        "children": {
+          "$length": 1
+        },
+        "editorData": {
+          "hidden": false
+        },
+        "material": "@project/assets/materials/M_Floor.material.json",
+        "name": "Mesh_Floor 02",
+        "nodeId": 60252,
+        "physicsOptions": {
+          "contributeToParentCollider": true
+        },
+        "position": {
+          "$bc": "v3",
+          "_": [
+            2,
+            3.5,
+            -18
+          ]
+        },
+        "receiveShadow": true,
+        "scale": {
+          "$bc": "v3",
+          "_": [
+            38,
+            1,
+            10
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "cbafbed06914cf36"
+      },
+      {
+        "$bc": "ENGINE.MeshNode",
+        "castShadow": true,
+        "children": {
+          "$length": 1
+        },
+        "editorData": {
+          "hidden": false
+        },
+        "material": "@project/assets/materials/M_Floor.material.json",
+        "name": "Mesh_Floor 03",
+        "nodeId": 4920,
+        "physicsOptions": {
+          "contributeToParentCollider": true
+        },
+        "position": {
+          "$bc": "v3",
+          "_": [
+            16,
+            3.5,
+            8
+          ]
+        },
+        "receiveShadow": true,
+        "scale": {
+          "$bc": "v3",
+          "_": [
+            8,
+            1,
+            16
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "cdf4f344e19f6f70"
+      },
+      {
+        "$bc": "ENGINE.MeshNode",
+        "castShadow": true,
+        "children": {
+          "$length": 1
+        },
+        "editorData": {
+          "hidden": false
+        },
+        "material": "@project/assets/materials/M_Floor.material.json",
+        "name": "Mesh_Floor 04",
+        "nodeId": 63039,
+        "physicsOptions": {
+          "contributeToParentCollider": true
+        },
+        "position": {
+          "$bc": "v3",
+          "_": [
+            -13,
+            3.5,
+            4
+          ]
+        },
+        "receiveShadow": true,
+        "scale": {
+          "$bc": "v3",
+          "_": [
+            8,
+            1,
+            8
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "df30fae849943f14"
+      },
+      {
+        "$bc": "ENGINE.MeshNode",
+        "castShadow": true,
+        "children": {
+          "$length": 1
+        },
+        "editorData": {
+          "hidden": false
+        },
+        "material": "@project/assets/materials/M_Floor.material.json",
+        "name": "Mesh_Floor 05",
+        "nodeId": 21844,
+        "physicsOptions": {
+          "contributeToParentCollider": true
+        },
+        "position": {
+          "$bc": "v3",
+          "_": [
+            -7,
+            3.5,
+            2
+          ]
+        },
+        "receiveShadow": true,
+        "scale": {
+          "$bc": "v3",
+          "_": [
+            4,
+            1,
+            4
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "db92fecce03134dd"
+      },
+      {
+        "$bc": "ENGINE.MeshNode",
+        "castShadow": true,
+        "children": {
+          "$length": 1
+        },
+        "editorData": {
+          "hidden": false
+        },
+        "material": "@project/assets/materials/M_Wall.material.json",
+        "name": "Mesh_Wall",
+        "navigationGeometryRole": "obstacle",
+        "nodeId": 17637,
+        "physicsOptions": {
+          "contributeToParentCollider": true
+        },
+        "position": {
+          "$bc": "v3",
+          "_": [
+            2,
+            3,
+            -21.5
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            -1.570796,
+            0,
+            0
+          ]
+        },
+        "scale": {
+          "$bc": "v3",
+          "_": [
+            38,
+            1,
+            10
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "777651b43dac7c2f"
+      },
+      {
+        "$bc": "ENGINE.MeshNode",
+        "castShadow": true,
+        "children": {
+          "$length": 1
+        },
+        "editorData": {
+          "hidden": false
+        },
+        "material": "@project/assets/materials/M_Wall.material.json",
+        "name": "Mesh_Wall 02",
+        "navigationGeometryRole": "obstacle",
+        "nodeId": 46968,
+        "physicsOptions": {
+          "contributeToParentCollider": true
+        },
+        "position": {
+          "$bc": "v3",
+          "_": [
+            21.5,
+            3,
+            -2
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            -1.570796,
+            0,
+            -1.570796
+          ]
+        },
+        "scale": {
+          "$bc": "v3",
+          "_": [
+            40,
+            1,
+            10
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "60c07b45ad12bd04"
+      },
+      {
+        "$bc": "ENGINE.MeshNode",
+        "castShadow": true,
+        "children": {
+          "$length": 1
+        },
+        "editorData": {
+          "hidden": false
+        },
+        "material": "@project/assets/materials/M_Wall.material.json",
+        "name": "Mesh_Wall 03",
+        "navigationGeometryRole": "obstacle",
+        "nodeId": 5006,
+        "physicsOptions": {
+          "contributeToParentCollider": true
+        },
+        "position": {
+          "$bc": "v3",
+          "_": [
+            -17.5,
+            3,
+            -2
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            -1.570796,
+            0,
+            1.570796
+          ]
+        },
+        "scale": {
+          "$bc": "v3",
+          "_": [
+            40,
+            1,
+            10
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "e0bdf1f90d54de5d"
+      },
+      {
+        "$bc": "ENGINE.MeshNode",
+        "castShadow": true,
+        "children": {
+          "$length": 1
+        },
+        "editorData": {
+          "hidden": false
+        },
+        "material": "@project/assets/materials/M_Wall.material.json",
+        "name": "Mesh_Wall 04",
+        "navigationGeometryRole": "obstacle",
+        "nodeId": 7621,
+        "physicsOptions": {
+          "contributeToParentCollider": true
+        },
+        "position": {
+          "$bc": "v3",
+          "_": [
+            2,
+            3,
+            17.5
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            -1.570796,
+            0,
+            0
+          ]
+        },
+        "scale": {
+          "$bc": "v3",
+          "_": [
+            38,
+            1,
+            10
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "78fe57f32767a9c9"
+      },
+      {
+        "$bc": "ENGINE.MeshNode",
+        "castShadow": true,
+        "children": {
+          "$length": 1
+        },
+        "editorData": {
+          "hidden": false
+        },
+        "material": "@project/assets/materials/M_Wall.material.json",
+        "name": "Mesh_Wall 05",
+        "navigationGeometryRole": "obstacle",
+        "nodeId": 42290,
+        "physicsOptions": {
+          "contributeToParentCollider": true
+        },
+        "position": {
+          "$bc": "v3",
+          "_": [
+            2,
+            3,
+            4.5
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            -1.570796,
+            0,
+            0
+          ]
+        },
+        "scale": {
+          "$bc": "v3",
+          "_": [
+            20,
+            1,
+            10
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "c8d28c860802de70"
+      },
+      {
+        "$bc": "ENGINE.MeshNode",
+        "castShadow": true,
+        "children": {
+          "$length": 1
+        },
+        "editorData": {
+          "hidden": false
+        },
+        "material": "@project/assets/materials/M_Wall.material.json",
+        "name": "Mesh_Wall 06",
+        "navigationGeometryRole": "obstacle",
+        "nodeId": 65324,
+        "physicsOptions": {
+          "contributeToParentCollider": true
+        },
+        "position": {
+          "$bc": "v3",
+          "_": [
+            4,
+            3,
+            9.5
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            -1.570796,
+            0,
+            0
+          ]
+        },
+        "scale": {
+          "$bc": "v3",
+          "_": [
+            16,
+            1,
+            10
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "0821b0e18ef53a0d"
+      },
+      {
+        "$bc": "ENGINE.MeshNode",
+        "castShadow": true,
+        "children": {
+          "$length": 1
+        },
+        "editorData": {
+          "hidden": false
+        },
+        "material": "@project/assets/materials/M_Wall.material.json",
+        "name": "Mesh_Wall 07",
+        "navigationGeometryRole": "obstacle",
+        "nodeId": 5606,
+        "physicsOptions": {
+          "contributeToParentCollider": true
+        },
+        "position": {
+          "$bc": "v3",
+          "_": [
+            11.5,
+            1.5,
+            0
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            -1.570796,
+            0,
+            -1.570796
+          ]
+        },
+        "scale": {
+          "$bc": "v3",
+          "_": [
+            8,
+            1,
+            5
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "139b4360100e29b8"
+      },
+      {
+        "$bc": "ENGINE.MeshNode",
+        "castShadow": true,
+        "children": {
+          "$length": 1
+        },
+        "editorData": {
+          "hidden": false
+        },
+        "material": "@project/assets/materials/M_Wall.material.json",
+        "name": "Mesh_Wall 08",
+        "navigationGeometryRole": "obstacle",
+        "nodeId": 3770,
+        "physicsOptions": {
+          "contributeToParentCollider": true
+        },
+        "position": {
+          "$bc": "v3",
+          "_": [
+            12.5,
+            6,
+            12.5
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            -1.570796,
+            0,
+            -1.570796
+          ]
+        },
+        "scale": {
+          "$bc": "v3",
+          "_": [
+            7,
+            1,
+            4
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "e8d05828daecb98a"
+      },
+      {
+        "$bc": "ENGINE.MeshNode",
+        "castShadow": true,
+        "children": {
+          "$length": 1
+        },
+        "editorData": {
+          "hidden": false
+        },
+        "material": "@project/assets/materials/M_Wall.material.json",
+        "name": "Mesh_Wall 09",
+        "navigationGeometryRole": "obstacle",
+        "nodeId": 2630,
+        "physicsOptions": {
+          "contributeToParentCollider": true
+        },
+        "position": {
+          "$bc": "v3",
+          "_": [
+            -8.5,
+            4,
+            6
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            -1.570796,
+            0,
+            -1.570796
+          ]
+        },
+        "scale": {
+          "$bc": "v3",
+          "_": [
+            4,
+            1,
+            8
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "273c37e54579b11e"
+      },
+      {
+        "$bc": "ENGINE.MeshNode",
+        "castShadow": true,
+        "children": {
+          "$length": 1
+        },
+        "editorData": {
+          "hidden": false
+        },
+        "material": "@project/assets/materials/M_Wall.material.json",
+        "name": "Mesh_Wall 10",
+        "navigationGeometryRole": "obstacle",
+        "nodeId": 17076,
+        "physicsOptions": {
+          "contributeToParentCollider": true
+        },
+        "position": {
+          "$bc": "v3",
+          "_": [
+            -11,
+            6,
+            7.5
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            -1.570796,
+            0,
+            3.141593
+          ]
+        },
+        "scale": {
+          "$bc": "v3",
+          "_": [
+            4,
+            1,
+            4
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "dc1468e22c185e3f"
+      },
+      {
+        "$bc": "ENGINE.MeshNode",
+        "castShadow": true,
+        "children": {
+          "$length": 1
+        },
+        "editorData": {
+          "hidden": false
+        },
+        "material": "@project/assets/materials/M_Wall.material.json",
+        "name": "Mesh_Wall 11",
+        "navigationGeometryRole": "obstacle",
+        "nodeId": 7044,
+        "physicsOptions": {
+          "contributeToParentCollider": true
+        },
+        "position": {
+          "$bc": "v3",
+          "_": [
+            11.51,
+            1,
+            7
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            -1.570796,
+            0,
+            -1.570796
+          ]
+        },
+        "scale": {
+          "$bc": "v3",
+          "_": [
+            4,
+            1,
+            4
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "458611941ac3b53e"
+      },
+      {
+        "$bc": "ENGINE.ModelMeshNode",
+        "castShadow": true,
+        "editorData": {
+          "hidden": false
+        },
+        "modelMaterial": "@project/packs/core_builder_pack/assets/materials/M_Floor_Dynamic.material.json",
+        "modelUrl": "@project/assets/models/SM_Wall_400x200.glb",
+        "name": "GLTFMesh_397",
+        "nodeId": 52774,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            -1,
+            0,
+            0
+          ]
+        },
+        "receiveShadow": true,
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            3.141592,
+            0,
+            -1.570796
+          ]
+        },
+        "scale": {
+          "$bc": "v3",
+          "_": [
+            1,
+            2,
+            4
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "5ba1f6e6b2485db0"
+      },
+      {
+        "$base": {
+          "$path": "@project/assets/prefabs/ammo-pickup-node.prefab.json"
+        },
+        "children": {
+          "0": {
+            "$bc": "ENGINE.MeshNode",
+            "children": {
+              "$length": 1
+            },
+            "nodeId": 40476,
+            "prefabId": "f5bcb676eb1dddfd",
+            "uuid": "9b05bc2f-d443-45d1-b35c-836f36ec7613"
+          },
+          "1": {
+            "$bc": "ENGINE.TriggerZoneNode",
+            "children": {
+              "$length": 1
+            },
+            "material": {
+              "$bc": "THREE.MeshBasicMaterial",
+              "color": {
+                "$bc": "c",
+                "_": [
+                  0,
+                  1,
+                  0
+                ]
+              },
+              "opacity": 0.5,
+              "transparent": true,
+              "uuid": "0da0bcf2-3d4b-4665-bc75-d6a736a4bbe2",
+              "wireframe": true
+            },
+            "nodeId": 57683,
+            "prefabId": "75e51c52ff1c1d18",
+            "selfHidden": false,
+            "uuid": "5f2ece51-1a52-434c-a816-2f6a421eec2b"
+          },
+          "$length": 2
+        },
+        "editableChildren": true,
+        "name": "Ammo Pickup",
+        "nodeId": 50800,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            6,
+            1.1,
+            -5.4
+          ]
+        },
+        "prefabId": "e490ba90f7532843",
+        "prefabPath": "@project/assets/prefabs/ammo-pickup-node.prefab.json",
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "cf91944520d78214"
+      },
+      {
+        "$base": {
+          "$path": "@project/assets/prefabs/fps-health-pickup-node.prefab.json"
+        },
+        "children": {
+          "0": {
+            "$bc": "ENGINE.MeshNode",
+            "children": {
+              "$length": 1
+            },
+            "nodeId": 31724,
+            "prefabId": "d1514b16d2673c25",
+            "uuid": "08d9e5b3-48da-40d4-90b9-ddac2d2ea4ed"
+          },
+          "1": {
+            "$bc": "ENGINE.TriggerZoneNode",
+            "children": {
+              "$length": 1
+            },
+            "material": {
+              "$bc": "THREE.MeshBasicMaterial",
+              "color": {
+                "$bc": "c",
+                "_": [
+                  0,
+                  1,
+                  0
+                ]
+              },
+              "opacity": 0.5,
+              "transparent": true,
+              "uuid": "b2ab6fc1-2760-4a41-87e4-c6a836ab1404",
+              "wireframe": true
+            },
+            "nodeId": 43765,
+            "prefabId": "91876923611d5eed",
+            "selfHidden": false,
+            "uuid": "164ced5d-7d58-46e1-a513-287ddf329c5a"
+          },
+          "$length": 2
+        },
+        "editableChildren": true,
+        "name": "Health Pickup",
+        "nodeId": 36493,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            -3.4,
+            1,
+            -4.9
+          ]
+        },
+        "prefabId": "6a57e53261b92640",
+        "prefabPath": "@project/assets/prefabs/fps-health-pickup-node.prefab.json",
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "789b57f4753d07d3"
+      },
+      {
+        "$bc": "ENGINE.PlayerStart",
+        "$initOptions": {},
+        "children": {
+          "$length": 2
+        },
+        "name": "DM PlayerStart 1",
+        "nodeId": 7090,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            9.4,
+            1,
+            -13.8
+          ]
+        },
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            0,
+            2.542945,
+            0
+          ]
+        },
+        "snapToGround": true,
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "1a523da618fabf76"
+      },
+      {
+        "$bc": "ENGINE.PlayerStart",
+        "$initOptions": {},
+        "children": {
+          "$length": 2
+        },
+        "name": "DM PlayerStart 2",
+        "nodeId": 61730,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            -7.2,
+            1,
+            -13.8
+          ]
+        },
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            0,
+            -2.659882,
+            0
+          ]
+        },
+        "snapToGround": true,
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "f6b6c14abfe9607f"
+      },
+      {
+        "$bc": "ENGINE.PlayerStart",
+        "$initOptions": {},
+        "children": {
+          "$length": 2
+        },
+        "name": "DM PlayerStart 3",
+        "nodeId": 7909,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            -12.6,
+            5.2,
+            -16.7
+          ]
+        },
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            0,
+            -2.495821,
+            0
+          ]
+        },
+        "snapToGround": true,
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "0effc044f1d19c1b"
+      },
+      {
+        "$bc": "ENGINE.PlayerStart",
+        "$initOptions": {},
+        "children": {
+          "$length": 2
+        },
+        "name": "DM PlayerStart 4",
+        "nodeId": 5238,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            14.9,
+            4.7,
+            7.3
+          ]
+        },
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            0,
+            1.115265,
+            0
+          ]
+        },
+        "snapToGround": true,
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "e9150d7ab183aa25"
+      },
+      {
+        "$bc": "ENGINE.PlayerStart",
+        "$initOptions": {},
+        "children": {
+          "$length": 2
+        },
+        "name": "DM PlayerStart 5",
+        "nodeId": 48507,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            -13.9,
+            4.7,
+            2.8
+          ]
+        },
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            0,
+            -1.371829,
+            0
+          ]
+        },
+        "snapToGround": true,
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "b9d427a034fc6862"
+      },
+      {
+        "$bc": "ENGINE.PlayerStart",
+        "$initOptions": {},
+        "children": {
+          "$length": 2
+        },
+        "name": "DM PlayerStart 6",
+        "nodeId": 3011,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            -8.5,
+            0.9,
+            13.1
+          ]
+        },
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            0,
+            -0.575959,
+            0
+          ]
+        },
+        "snapToGround": true,
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "74257b4d92129e8c"
+      },
+      {
+        "$bc": "ENGINE.PlayerStart",
+        "$initOptions": {},
+        "children": {
+          "$length": 2
+        },
+        "name": "DM PlayerStart 7",
+        "nodeId": 35942,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            15.9,
+            0.9,
+            10.4
+          ]
+        },
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            0,
+            0.991347,
+            0
+          ]
+        },
+        "snapToGround": true,
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "a90ccef289a9dd42"
+      },
+      {
+        "$bc": "ENGINE.PlayerSpawner",
+        "$initOptions": {},
+        "name": "PlayerSpawner",
+        "nodeId": 52817,
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "966d5d4baf870630"
+      }
+    ],
+    "editorData": {
+      "sceneTree": {
+        "children": [
+          {
+            "id": "folder-17d727a8195d999b",
+            "name": "Waypoints",
+            "nodeType": "folder"
+          },
+          {
+            "id": "cfe05433-9edc-4dfe-a535-c71f33e92d78",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "003eae0d37a591ee",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "48922da0-65a7-4e77-a27a-c84665963a13",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "7d0c0427-d8cc-485d-807a-3cc101004b9b",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "0c273b57-2978-41d3-bdf9-c87bd5938a42",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "1bd88587-d6fa-4c32-8de1-8672b5235f9a",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "edc76437-7320-402a-8873-0c996f453904",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "d482cee3-0ebd-4917-a5e3-8867688ab044",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "b3ba8c09-a2ff-4d58-b865-71ed416e3794",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "5d2e3144-cb80-47a2-84db-ce4481d9ce26",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "2e8094bf-fdfd-458f-8cb7-1c963573d783",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "ceaffd11-ae38-4e3b-8ba0-fd6f1f76f45b",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "3f75f0fe-dd74-492d-a844-aa876b4bdf1f",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "7235fecf-8978-481b-827a-d2d5b1066897",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "46475193-b622-4fe4-8d81-d6908c0dbcb2",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "91eb6f02-6438-4d64-b02d-bffea78da74e",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "ff2ebe73-6043-4223-80a3-37f03810a2cf",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "f780f347-2076-4fa2-a728-c8d1d5ddc898",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "158a332b-5759-4763-a464-d63a8c92d61f",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "9235db27-32f8-4e89-9928-fee3a242bb3b",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "928b1975-19f3-4a9e-a315-e6191aa0818a",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "a7b619a9-a588-4be1-adea-bd3eabc2db89",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "95a3bdbb-3bbd-4e89-a684-1929760933ca",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "2000577b-24d5-4db8-9d42-a5ac683930a0",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "b82d81c5-6613-4c4f-9d92-7de57c5fe214",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "6a9cfb48-a1fc-449a-8347-5e30006ba62a",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "923afe06-4f06-478d-adcb-6b5cdbacf7bf",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "27d84ab0-6527-41c5-a232-3b644acc7784",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "f7945224-abb3-44f6-9044-affa8ae08449",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "beb98753-fc25-4e52-a860-f2750afe1422",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "fbbe78ad-4c06-4a2e-8b7d-1826fb6993f6",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "68c9f78a-adec-49c8-be36-5b53a25dd94a",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "01832535-d039-4ab0-b833-f7398a536a4c",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "d4554e54-325d-434c-9edd-8bf734c7b721",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "f3bc190d-795e-4c6a-96f4-a06cc32561e4",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "bb0d91b1-adab-40a4-b3d6-5214f949ce4c",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "a9deb95e-4b6d-4073-b0bb-d4f56279d337",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "2e741784-e711-42fa-bb05-d0e05b36af37",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "beb7ac72-8891-47ee-9d16-fad32e4547aa",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "554a4cc1-423b-45ac-833e-6c2c966036cb",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "bfbeed97-f572-407f-9d11-4966c36cd478",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "4c13aec2-20df-4185-9649-68ec6b9f47df",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "35d6ede8-ae04-4384-95c2-462647bfb101",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "8477c1c1-5c21-4e69-a206-e7b9648b0162",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "ff0f0b6f-0020-444d-83c7-68e02bb3cd38",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "08203a20-9556-416c-9337-cd866e3b515d",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "b6174e5f-7b6e-4ea9-9dc0-c099a25d25e1",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "fe43ba79-362d-4161-9066-855ee8731392",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "453ef030-633e-4126-85f6-a73557c85a38",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "7654e896-adf3-4557-a686-1af20741b826",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "a1589c3f-d037-4936-8052-20294246253e",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "e6612f74-07e4-4af7-8c59-622599de399f",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "9e2cb01d-9b40-4956-adf2-9e1d901c3603",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "fac7b8c5-1e5f-467d-9cd7-c73665062779",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "bedbc6cc-5767-4dc0-a28e-403dc21b691c",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "8dae19c8-c42a-4bb5-a7da-8b0e4ee1f81c",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "e5d2ff2e-0a98-4aab-b1d6-e5dca36acc25",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "7152a696-aa21-4bcc-a840-aca8674bf417",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "e515232371d59a43",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "378f235d-7177-4d33-977f-0f83308b5ab0",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "cbafbed06914cf36",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "cdf4f344e19f6f70",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "df30fae849943f14",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "db92fecce03134dd",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "777651b43dac7c2f",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "60c07b45ad12bd04",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "e0bdf1f90d54de5d",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "78fe57f32767a9c9",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "c8d28c860802de70",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "0821b0e18ef53a0d",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "139b4360100e29b8",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "e8d05828daecb98a",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "273c37e54579b11e",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "dc1468e22c185e3f",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "458611941ac3b53e",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "5ba1f6e6b2485db0",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "cf91944520d78214",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "789b57f4753d07d3",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "1a523da618fabf76",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "f6b6c14abfe9607f",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "0effc044f1d19c1b",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "e9150d7ab183aa25",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "b9d427a034fc6862",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "74257b4d92129e8c",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "a90ccef289a9dd42",
+            "isExpanded": false,
+            "nodeType": "actor"
+          },
+          {
+            "id": "966d5d4baf870630",
+            "isExpanded": false,
+            "nodeType": "actor"
+          }
+        ],
+        "id": "f4415fee1c4b5530",
+        "nodeType": "scene"
+      }
+    },
+    "gameModeClass": "GAME.FpsDeathmatchGameMode",
+    "postProcessConfiguration": {
+      "effects": [
+        {
+          "enabled": true,
+          "exposure": 0.5,
+          "mode": 4,
+          "type": "toneMapping"
+        },
+        {
+          "enabled": false,
+          "ignoreBackground": true,
+          "levels": 10,
+          "mipmapBlur": true,
+          "radius": 0.12,
+          "selectiveEmissive": false,
+          "smoothing": 0.69,
+          "strength": 0.15,
+          "threshold": 2,
+          "type": "bloom"
+        },
+        {
+          "bias": 0.025,
+          "color": null,
+          "depthAwareUpsampling": true,
+          "distanceExponent": 0.65,
+          "distanceFallOff": 0.69,
+          "enabled": false,
+          "fade": 0.01,
+          "gtaoRadius": 0.34,
+          "gtaoSamples": 16,
+          "gtaoStrength": 1,
+          "luminanceInfluence": 0.7,
+          "minRadiusScale": 0.33,
+          "resolutionScale": 1,
+          "ssaoRadius": 0.1,
+          "ssaoSamples": 9,
+          "ssaoStrength": 1.33,
+          "thickness": 0.4,
+          "type": "ao",
+          "worldDistanceFalloff": 0.0025,
+          "worldDistanceThreshold": 0.02,
+          "worldProximityFalloff": 0.0001,
+          "worldProximityThreshold": 0.0003
+        },
+        {
+          "enabled": false,
+          "preset": 2,
+          "type": "antiAliasing"
+        }
+      ]
+    },
+    "resources": {
+      "navMesh": {
+        "path": "@project/assets/default.navmesh"
+      },
+      "navMeshSettings": {
+        "path": "@project/assets/default.navmsettings.json"
+      }
+    },
+    "settings": {
+      "gameModeClass": "GAME.FpsDeathmatchGameMode"
+    },
+    "uuid": "f4415fee1c4b5530"
+  },
+  "$version": 3
+}

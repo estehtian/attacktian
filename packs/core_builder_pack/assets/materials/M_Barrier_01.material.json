@@ -1,0 +1,41 @@
+{
+  "$root": {
+    "$bc": "THREE.MeshStandardMaterial",
+    "color": {
+      "$bc": "c",
+      "_": [
+        0.296138,
+        0.296138,
+        0.296138
+      ]
+    },
+    "map": {
+      "$bc": "ENGINE.UrlTexture",
+      "$uuid": "fa61e0d7-b6ae-49b3-acf8-b1e4ffe018b0",
+      "colorSpace": "srgb",
+      "url": "@project/assets/textures/M_Barrier01_BC.jpg"
+    },
+    "metalness": 0.1,
+    "name": "M_Barrier_01",
+    "normalMap": {
+      "$bc": "ENGINE.UrlTexture",
+      "$uuid": "562cd623-1c4b-49ac-9def-9d3793855391",
+      "url": "@project/assets/textures/M_Barrier01_N.jpg"
+    },
+    "normalScale": {
+      "$bc": "v2",
+      "_": [
+        1,
+        -1
+      ]
+    },
+    "roughness": 0.93,
+    "roughnessMap": {
+      "$bc": "ENGINE.UrlTexture",
+      "$uuid": "3d94d031-9725-4733-af4d-c78902765258",
+      "url": "@project/assets/textures/T_Grunge01_R.jpg"
+    },
+    "uuid": "768fd7a1-4f98-471c-8c1f-073302585317"
+  },
+  "$version": 2
+}
