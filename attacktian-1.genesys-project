@@ -1,0 +1,42 @@
+{
+  "defaultScene": "./assets/default.genesys-scene",
+  "engineVersion": "21.0.1",
+  "assetCompiler": {
+    "enabled": false,
+    "compileOnPlay": false,
+    "textureCompression": {
+      "enabled": true,
+      "quality": "medium",
+      "maxSize": 2048,
+      "formats": {
+        "png": true,
+        "jpeg": true,
+        "webp": false
+      },
+      "exclude": []
+    },
+    "meshCompression": {
+      "enabled": true,
+      "level": "medium"
+    },
+    "animationOptimization": {
+      "enabled": true
+    },
+    "audioCompression": {
+      "enabled": true,
+      "quality": "medium",
+      "formats": {
+        "wav": true,
+        "flac": true,
+        "aiff": true,
+        "ogg": true,
+        "m4a": true,
+        "aac": true
+      }
+    }
+  },
+  "defaultServerScene": "./assets/online-arena.genesys-scene",
+  "alwaysCopyAssets": [
+    "@project/assets/online-arena.genesys-scene"
+  ]
+}

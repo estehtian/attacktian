@@ -1,0 +1,9 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "tasks": {
+    "build": {
+      "outputs": ["dist/**", ".editor/build-stamp.json", ".intermediate/tsconfig.tsbuildinfo", ".intermediate/property-metadata-cache.json", ".intermediate/property-metadata-gate.json", ".intermediate/tsc-inputs.json"],
+      "inputs": ["src/**", "packs/**", "scripts/**", "tsconfig*.json", "vite.config.*", "package.json", ".genesys/sdk/**"]
+    }
+  }
+}
