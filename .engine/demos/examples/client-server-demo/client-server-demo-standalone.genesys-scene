@@ -1,0 +1,438 @@
+{
+  "$objects": [
+    {
+      "$bc": "THREE.DirectionalLight",
+      "$id": 1,
+      "$value": {
+        "_": [
+          {
+            "$bc": "c",
+            "_": [
+              1,
+              1,
+              1
+            ]
+          },
+          1
+        ]
+      }
+    },
+    {
+      "$bc": "THREE.AmbientLight",
+      "$id": 2,
+      "$value": {
+        "_": [
+          {
+            "$bc": "c",
+            "_": [
+              1,
+              1,
+              1
+            ]
+          },
+          0.4
+        ]
+      }
+    },
+    {
+      "$bc": "GAME.InteractiveDoor",
+      "$id": 3,
+      "$value": {
+        "children": [
+          {
+            "$bc": "ENGINE.SceneNode",
+            "children": [
+              {
+                "$bc": "ENGINE.MeshNode",
+                "castShadow": true,
+                "children": {
+                  "$length": 1
+                },
+                "geometry": {
+                  "$bc": "THREE.BoxGeometry",
+                  "_": [
+                    2,
+                    3,
+                    0.2
+                  ]
+                },
+                "material": {
+                  "$bc": "THREE.MeshStandardMaterial",
+                  "color": {
+                    "$bc": "c",
+                    "_": [
+                      0.258183,
+                      0.059511,
+                      0.006512
+                    ]
+                  },
+                  "roughness": 0.8,
+                  "uuid": "1f53856f-1c29-4bde-ad9c-abe67bb62305"
+                },
+                "nodeId": 29992,
+                "position": {
+                  "$bc": "v3",
+                  "_": [
+                    1,
+                    0,
+                    0
+                  ]
+                },
+                "receiveShadow": true,
+                "uuid": "164847e8-7214-41d4-bd6d-83e3fbaf2dc9"
+              }
+            ],
+            "nodeId": 8627,
+            "uuid": "2c5d7e8f-4a3b-4c9d-0e6f-8a9b1c2d4e6f-root"
+          }
+        ],
+        "nodeId": 56566,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            5,
+            0.5,
+            0
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "2c5d7e8f-4a3b-4c9d-0e6f-8a9b1c2d4e6f"
+      }
+    }
+  ],
+  "$root": {
+    "$bc": "ENGINE.World",
+    "children": [
+      {
+        "$bc": "ENGINE.PrimitiveNode",
+        "children": [
+          {
+            "$bc": "ENGINE.MeshNode",
+            "children": {
+              "$length": 1
+            },
+            "geometry": {
+              "$bc": "THREE.BoxGeometry",
+              "_": [
+                100,
+                0.1,
+                100
+              ]
+            },
+            "nodeId": 32565,
+            "receiveShadow": true,
+            "uuid": "1a2b3c4d-5e6f-7a8b-9c0d-1e2f3a4b5c6d"
+          }
+        ],
+        "name": "Ground",
+        "nodeId": 7476,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            0,
+            -0.9,
+            0
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "3f8a9c2d-1e4b-4a7c-9d2e-5f6a8b9c0d1e"
+      },
+      {
+        "$bc": "ENGINE.PrimitiveNode",
+        "children": [
+          {
+            "$bc": "ENGINE.DirectionalLightNode",
+            "castShadow": true,
+            "children": [
+              {
+                "$ref": 1
+              }
+            ],
+            "light": {
+              "$ref": 1
+            },
+            "nodeId": 59769,
+            "uuid": "bcc7b045-0ff9-40ad-b26a-fcf1cf52d63b"
+          }
+        ],
+        "name": "DirectionalLight",
+        "nodeId": 8317,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            10,
+            50,
+            -10
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "7b3c5d8e-2f9a-4c1d-8e3f-6a7b9c0d2e4f"
+      },
+      {
+        "$bc": "ENGINE.PrimitiveNode",
+        "children": [
+          {
+            "$bc": "ENGINE.AmbientLightNode",
+            "children": [
+              {
+                "$ref": 2
+              }
+            ],
+            "light": {
+              "$ref": 2
+            },
+            "nodeId": 14437,
+            "uuid": "12edda3e-94b1-4794-bca3-0b749bf660ad"
+          }
+        ],
+        "name": "AmbientLight",
+        "nodeId": 19995,
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "9d4e6f1a-3b0c-4d2e-9f4a-7b8c0d1e3f5a"
+      },
+      {
+        "$bc": "ENGINE.PrimitiveNode",
+        "children": [
+          {
+            "$bc": "ENGINE.SceneEnvironmentNode",
+            "bottomColor": "#FFE6E6",
+            "middleColor": "#E24A4A",
+            "nodeId": 8040,
+            "sourceType": "Procedural",
+            "topColor": "#3C0F0F",
+            "uuid": "c9e6e881-b99b-4c12-972c-8bbfd03c21c5"
+          }
+        ],
+        "name": "Skybox",
+        "nodeId": 2536,
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "1e5f7a2b-4c3d-4e5f-0a6b-8c9d1e2f4a6b"
+      },
+      {
+        "$bc": "ENGINE.PrimitiveNode",
+        "children": [
+          {
+            "$bc": "ENGINE.MeshNode",
+            "castShadow": true,
+            "children": {
+              "$length": 1
+            },
+            "geometry": {
+              "$bc": "THREE.BoxGeometry",
+              "_": [
+                30,
+                4,
+                0.5
+              ]
+            },
+            "material": {
+              "$bc": "THREE.MeshStandardMaterial",
+              "color": {
+                "$bc": "c",
+                "_": [
+                  0.8,
+                  0.4,
+                  0.4
+                ]
+              },
+              "roughness": 0.9,
+              "uuid": "814e452c-ac4d-429b-842b-c955ec312038"
+            },
+            "nodeId": 60126,
+            "receiveShadow": true,
+            "uuid": "86ec6ce2-7df3-4526-8e82-92c35f3cd2d5"
+          }
+        ],
+        "name": "Actor_18",
+        "nodeId": 46715,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            0,
+            1,
+            -15
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "2f6a8b3c-5d4e-4f6a-1b7c-9d0e2f3a5b7c"
+      },
+      {
+        "$bc": "ENGINE.PrimitiveNode",
+        "children": [
+          {
+            "$bc": "ENGINE.MeshNode",
+            "castShadow": true,
+            "children": {
+              "$length": 1
+            },
+            "geometry": {
+              "$bc": "THREE.BoxGeometry",
+              "_": [
+                30,
+                4,
+                0.5
+              ]
+            },
+            "material": {
+              "$bc": "THREE.MeshStandardMaterial",
+              "color": {
+                "$bc": "c",
+                "_": [
+                  0.8,
+                  0.4,
+                  0.4
+                ]
+              },
+              "roughness": 0.9,
+              "uuid": "0d73ce47-ae4f-4774-94c8-b219672bccd9"
+            },
+            "nodeId": 24906,
+            "receiveShadow": true,
+            "uuid": "71c71c32-d1dd-4baf-9e1c-acd2370ef861"
+          }
+        ],
+        "name": "Actor_19",
+        "nodeId": 64247,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            0,
+            1,
+            15
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "4a7b9c0d-6e5f-4a1b-2c8d-0e1f3a4b6c8d"
+      },
+      {
+        "$ref": 3
+      },
+      {
+        "$bc": "GAME.InteractiveSwitch",
+        "children": [
+          {
+            "$bc": "ENGINE.SceneNode",
+            "children": [
+              {
+                "$bc": "ENGINE.MeshNode",
+                "castShadow": true,
+                "children": {
+                  "$length": 1
+                },
+                "geometry": {
+                  "$bc": "THREE.BoxGeometry",
+                  "_": [
+                    0.5,
+                    0.5,
+                    0.1
+                  ]
+                },
+                "material": {
+                  "$bc": "THREE.MeshStandardMaterial",
+                  "color": {
+                    "$bc": "c",
+                    "_": [
+                      1,
+                      0,
+                      0
+                    ]
+                  },
+                  "emissive": {
+                    "$bc": "c",
+                    "_": [
+                      0.033105,
+                      0,
+                      0
+                    ]
+                  },
+                  "emissiveIntensity": 0.5,
+                  "uuid": "84a5892a-98e2-4256-8cee-263a9ea86a23"
+                },
+                "nodeId": 14327,
+                "receiveShadow": true,
+                "uuid": "28c65793-52a8-4b6a-a891-a62da0e25417"
+              }
+            ],
+            "nodeId": 57561,
+            "uuid": "3d6e8f9a-5b4c-4d0e-1f7a-9b0c2d3e5f7a-root"
+          }
+        ],
+        "linkedDoor": {
+          "$ref": 3
+        },
+        "nodeId": 30315,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            -5,
+            0.5,
+            0
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "3d6e8f9a-5b4c-4d0e-1f7a-9b0c2d3e5f7a"
+      },
+      {
+        "$bc": "ENGINE.PlayerStart",
+        "children": [
+          {
+            "$bc": "ENGINE.SceneNode",
+            "nodeId": 7864,
+            "uuid": "51cd39ed-a7f7-4a7c-8891-15750f7b7281"
+          }
+        ],
+        "name": "Player Start",
+        "nodeId": 54076,
+        "position": {
+          "$bc": "v3",
+          "_": [
+            0,
+            0.5,
+            0
+          ]
+        },
+        "userData": {
+          "objectFlags": 6
+        },
+        "uuid": "4e7f9a0b-6c5d-4e1f-2a8b-0c1d3e4f6a8b"
+      },
+      {
+        "$bc": "ENGINE.PlayerSpawner",
+        "$initOptions": {},
+        "name": "PlayerSpawner",
+        "uuid": "e76e2645-2ee9-407c-a877-49ed3e7e178e",
+        "nodeId": 1001
+      },
+      {
+        "$bc": "GAME.MovingCubeSpawner",
+        "$initOptions": {},
+        "name": "MovingCubeSpawner",
+        "uuid": "a8d52db7-b541-45e3-a919-c1c11f50c32d",
+        "nodeId": 1002
+      }
+    ],
+    "gameModeClass": "GAME.StandaloneGameMode",
+    "postProcessConfiguration": null,
+    "settings": {
+      "gameModeClass": "GAME.StandaloneGameMode"
+    },
+    "uuid": "b651b3c83a3b021e"
+  },
+  "$version": 3
+}

@@ -1,0 +1,272 @@
+{
+  "$objects": [
+    {
+      "$bc": "ENGINE.DirectionalLightNode",
+      "$id": 1,
+      "$value": {
+        "castShadow": true,
+        "children": [
+          {
+            "$ref": 2
+          }
+        ],
+        "isSunLight": true,
+        "light": {
+          "$ref": 2
+        },
+        "rotation": {
+          "$bc": "e",
+          "_": [
+            1.373401,
+            -0.193658,
+            0.766163
+          ]
+        },
+        "userData": {
+          "objectFlags": 1
+        },
+        "uuid": "f6181273-f20e-45fd-9ed6-7ac1905f35f4"
+      }
+    },
+    {
+      "$bc": "THREE.DirectionalLight",
+      "$id": 2,
+      "$value": {
+        "_": [
+          {
+            "$bc": "c",
+            "_": [
+              1,
+              1,
+              1
+            ]
+          },
+          1
+        ]
+      }
+    },
+    {
+      "$bc": "ENGINE.AmbientLightNode",
+      "$id": 3,
+      "$value": {
+        "children": [
+          {
+            "$ref": 4
+          }
+        ],
+        "light": {
+          "$ref": 4
+        },
+        "userData": {
+          "objectFlags": 1
+        },
+        "uuid": "16b9afd8-70e0-4a37-b448-369521654732"
+      }
+    },
+    {
+      "$bc": "THREE.AmbientLight",
+      "$id": 4,
+      "$value": {
+        "_": [
+          {
+            "$bc": "c",
+            "_": [
+              1,
+              1,
+              1
+            ]
+          },
+          0.5
+        ]
+      }
+    },
+    {
+      "$bc": "ENGINE.MeshNode",
+      "$id": 5,
+      "$value": {
+        "children": {
+          "$length": 1
+        },
+        "geometry": {
+          "$bc": "THREE.BoxGeometry",
+          "_": [
+            500,
+            0.1,
+            500
+          ]
+        },
+        "material": {
+          "$bc": "$global",
+          "name": "DefaultMaterial"
+        },
+        "name": "GroundMesh",
+        "receiveShadow": true,
+        "userData": {
+          "objectFlags": 1
+        },
+        "uuid": "4fe67ed8-d152-4b7b-9364-7ac9bed083ed",
+        "uvScaleTilesPerUnit": 0.2
+      }
+    }
+  ],
+  "$root": {
+    "$bc": "ENGINE.World",
+    "children": [
+      {
+        "$bc": "ENGINE.SceneNode",
+        "$initOptions": {
+          "children": [
+            {
+              "$ref": 1
+            }
+          ],
+          "isRoot": true
+        },
+        "children": [
+          {
+            "$ref": 1
+          }
+        ],
+        "name": "Directional Light",
+        "position": {
+          "$bc": "v3",
+          "_": [
+            10,
+            50,
+            -10
+          ]
+        },
+        "userData": {
+          "objectFlags": 2
+        },
+        "uuid": "43319c84-73ea-481d-ba82-dd849b1affd7",
+        "nodeId": 1001
+      },
+      {
+        "$bc": "ENGINE.SceneNode",
+        "$initOptions": {
+          "children": [
+            {
+              "$ref": 3
+            }
+          ],
+          "isRoot": true
+        },
+        "children": [
+          {
+            "$ref": 3
+          }
+        ],
+        "name": "Ambient Light",
+        "userData": {
+          "objectFlags": 2
+        },
+        "uuid": "a063145e-87d2-4a2c-adb4-4a6427e4d45c",
+        "nodeId": 1002
+      },
+      {
+        "$bc": "ENGINE.SceneNode",
+        "$initOptions": {
+          "children": [
+            {
+              "$ref": 5
+            }
+          ],
+          "isRoot": true
+        },
+        "children": [
+          {
+            "$ref": 5
+          }
+        ],
+        "name": "Ground",
+        "position": {
+          "$bc": "v3",
+          "_": [
+            0,
+            -0.9,
+            0
+          ]
+        },
+        "userData": {
+          "objectFlags": 2
+        },
+        "uuid": "b60d82af-2430-4cc7-a0a5-08984f6acd77",
+        "nodeId": 1003
+      },
+      {
+        "$bc": "ENGINE.PlayerStart",
+        "$initOptions": {},
+        "name": "Player Start",
+        "position": {
+          "$bc": "v3",
+          "_": [
+            -3,
+            0,
+            3
+          ]
+        },
+        "uuid": "db7afd81-273b-4465-86d9-55673efee51d",
+        "nodeId": 1004
+      },
+      {
+        "$bc": "ENGINE.PlayerStart",
+        "$initOptions": {},
+        "name": "Player Start",
+        "position": {
+          "$bc": "v3",
+          "_": [
+            3,
+            0,
+            3
+          ]
+        },
+        "uuid": "c7cb6299-2105-4814-97f0-f3a6049e48b0",
+        "nodeId": 1005
+      },
+      {
+        "$bc": "ENGINE.PlayerStart",
+        "$initOptions": {},
+        "name": "Player Start",
+        "position": {
+          "$bc": "v3",
+          "_": [
+            -3,
+            0,
+            -3
+          ]
+        },
+        "uuid": "38f4940a-8a9e-45ff-bfce-40ca4279f894",
+        "nodeId": 1006
+      },
+      {
+        "$bc": "ENGINE.PlayerStart",
+        "$initOptions": {},
+        "name": "Player Start",
+        "position": {
+          "$bc": "v3",
+          "_": [
+            3,
+            0,
+            -3
+          ]
+        },
+        "uuid": "1aab2ad3-e385-43b5-97c5-f1aac1aece7f",
+        "nodeId": 1007
+      },
+      {
+        "$bc": "ENGINE.PlayerSpawner",
+        "name": "PlayerSpawner",
+        "uuid": "5f9bf77a-eb38-4973-a283-b398be9a24b4",
+        "nodeId": 1008
+      }
+    ],
+    "editorData": {},
+    "gameModeClass": null,
+    "postProcessConfiguration": null,
+    "resources": null,
+    "settings": {},
+    "uuid": "9dc994a518b91279"
+  },
+  "$version": 3
+}
